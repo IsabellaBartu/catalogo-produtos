@@ -1,0 +1,20 @@
+<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <style>
+        /* Cores ajustadas para visibilidade em fundo branco */
+        .vitrare-text { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 700; fill: #D4AF37; /* Dourado */ }
+        .slogan-text { font-family: 'Lato', sans-serif; font-size: 12px; font-weight: 400; fill: #D4AF37; /* Dourado */ letter-spacing: 0.1em; }
+        .icon-gold { fill: #D4AF37; /* Dourado */ }
+        .icon-dark { fill: #2C3E50; /* Cinza escuro */ }
+    </style>
+    <defs>
+        <clipPath id="clipPath">
+            <rect width="30" height="30" x="5" y="10" rx="6" />
+        </clipPath>
+    </defs>
+    <g>
+        <path d="M5 25 L 20 10 L 35 25 L 20 40 Z" class="icon-dark" />
+        <path d="M12.5 25 L 20 17.5 L 27.5 25 L 20 32.5 Z" class="icon-gold" clip-path="url(#clipPath)" />
+    </g>
+    <text x="45" y="32" class="vitrare-text">Vitrare</text>
+    <text x="47" y="45" class="slogan-text">MÓVEIS</text>
+</svg>

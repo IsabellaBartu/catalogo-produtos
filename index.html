@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrare Móveis - Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="preloader"><div class="spinner"></div></div>
+
+  <header>
+    <a href="#" data-page="home" class="logo-link">
+      <img src="uploads/vitrare-logo.svg" alt="Vitrare Móveis Logo">
+    </a>
+    <div class="header-search">
+      <input type="text" id="searchInput" placeholder="Buscar na categoria atual...">
+      <i class="fa-solid fa-magnifying-glass"></i>
+    </div>
+  </header>
+
+  <div class="main-container">
+    <aside class="sidebar">
+      <h3>Categorias</h3>
+      <ul class="sidebar-nav">
+        <li><a class="active-link" data-page="home"><i class="fa-solid fa-house"></i>Página Inicial</a></li>
+        <li><a data-page="mesas"><i class="fa-solid fa-table"></i>Mesas</a></li>
+        <li><a data-page="cadeiras"><i class="fa-solid fa-chair"></i>Cadeiras</a></li>
+        <li><a data-page="almofadas"><i class="fa-solid fa-couch"></i>Almofadas</a></li>
+      </ul>
+    </aside>
+
+    <main class="content-area">
+      
+      <div id="home" class="page active">
+        <div class="hero-banner">
+          <div class="hero-text">
+            <h2>Catálogo de Produtos</h2>
+            <p>Encontre peças exclusivas que combinam conforto, qualidade e estilo.</p>
+          </div>
+        </div>
+        <h3 class="section-title">Produtos em Destaque</h3>
+        <div class="gallery">
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Modern-Mesa-de-Jantar-Retangular-com-Tampo-de-Vidro-Agata-Off-White-e-Nature-130-cm-4488-934018-1.jpg" alt="Mesa de Jantar Ágata" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Ágata</h3>
+              <p class="description">Design escultural com base em madeira e tampo de vidro.</p>
+              <p class="price">R$ 3.200,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+              <div class="image-container"><img src="uploads/Kit-2-Cadeiras-Oiti-Natuame-Linho-Cru-scaled-1.jpg" alt="Cadeira Oiti Linho" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Cadeira Oiti Linho</h3>
+                <p class="description">Conforto e sofisticação para sua sala de jantar.</p>
+                <p class="price">R$ 450,00</p>
+              </div>
+          </div>
+          <div class="product-card">
+              <div class="image-container"><img src="uploads/jogo_de_almofadas_decorativas_folhas_verdes_9915_1_593ecc2f18c7ab02c1bb37067dc37f38.webp" alt="Almofada Folha" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Kit Almofadas Folhas</h3>
+                <p class="description">Estampa botânica que traz a natureza para dentro de casa.</p>
+                <p class="price">R$ 89,90</p>
+              </div>
+          </div>
+        </div>
+        <h3 class="section-title">Navegue por Categoria</h3>
+        <div class="category-nav">
+          <a class="category-card" data-page="mesas"><img src="uploads/Keva-Mesa-de-Jantar-Redonda-Porto-Natural-e-Preta-2081-0375601-1.webp" alt="Categoria Mesas"><span>Mesas</span></a>
+          <a class="category-card" data-page="cadeiras"><img src="uploads/cadeira_de_jantar_estofada_ottawa_amendoa_e_linho_off_white_1949_1_1e3b4fcef9dae55443d100b38666812a.webp" alt="Categoria Cadeiras"><span>Cadeiras</span></a>
+          <a class="category-card" data-page="almofadas"><img src="uploads/WhatsAppImage2024-10-22at09.03.41_e67e8b4f-6614-4b6a-96ea-db60f02f8d65_800x.webp" alt="Categoria Almofadas"><span>Almofadas</span></a>
+        </div>
+      </div>
+
+      <div id="mesas" class="page">
+        <h2>Nossas Mesas</h2>
+        <div class="gallery">
+          <div class="product-card">
+            <div class="image-container"><img src="https://www.inusual.com.br/cdn/shop/files/Mesa-de-Centro-Sofia.jpg?v=1682515881&width=1400" alt="Mesa de Centro Sofia" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Centro Sofia</h3>
+              <p class="description">Design orgânico e minimalista em madeira nobre.</p>
+              <p class="price">R$ 1.250,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="https://images.tcdn.com.br/img/img_prod/1200469/mesas_de_centro_organica_vincent_135x60_freijo_799_1_27b4d3d3ba5081ef591218207453f4ad.png" alt="Mesa de Centro Vincent" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Centro Vincent</h3>
+              <p class="description">Estilo industrial com tampo de Freijó e base de metal.</p>
+              <p class="price">R$ 980,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="https://cdn.atelierclassico.com.br/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/m/e/mesa-centro-inglesa-imbuia_5_.jpg" alt="Mesa de Centro Inglesa" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Centro Inglesa</h3>
+              <p class="description">Clássica e elegante, com acabamento em Imbuia.</p>
+              <p class="price">R$ 2.100,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Keva-Mesa-de-Jantar-Redonda-Porto-Natural-e-Preta-2081-0375601-1.webp" alt="Mesa de Jantar Porto" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Porto</h3>
+              <p class="description">Estilo industrial com tampo em madeira e pés hairpin de aço.</p>
+              <p class="price">R$ 899,90</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Modern-Mesa-de-Jantar-Retangular-com-Tampo-de-Vidro-Agata-Off-White-e-Nature-130-cm-4488-934018-1.jpg" alt="Mesa de Jantar Ágata" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Ágata</h3>
+              <p class="description">Design escultural com base em madeira e tampo de vidro.</p>
+              <p class="price">R$ 3.200,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Lemare-MC3B3veis-Mesa-Saarinen-Tulip-Jantar-EspC3ADrito-Santo-198x122cm-Base-Branca-2931-160635-1.webp" alt="Mesa de Jantar Tulip" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Tulip</h3>
+              <p class="description">Um ícone do design moderno, ideal para ambientes minimalistas.</p>
+              <p class="price">R$ 2.850,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Keva-Mesa-de-Jantar-Retangular-Famille-AmC3AAndoa-Rustico-160-cm-9342-875707-1.jpg" alt="Mesa de Jantar Famille" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Famille</h3>
+              <p class="description">Robusta e rústica, perfeita para reunir a família.</p>
+              <p class="price">R$ 1.950,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Pradel-Mesa-de-EscritC3B3rio-Anah-FreijC3B3-e-Preta-135-cm-0170-267309-1.jpg" alt="Mesa de Escritório Anah" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Escritório Anah</h3>
+              <p class="description">Linhas retas e design clean para seu home office.</p>
+              <p class="price">R$ 750,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/14070180IXM001G.jpg" alt="Mesa de Jantar Clássica" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Clássica</h3>
+              <p class="description">Versátil e atemporal, se adapta a qualquer decoração.</p>
+              <p class="price">R$ 1.100,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Modern-Mesa-de-Jantar-Redonda-com-Tampo-de-Vidro-Isis-Preta-117-cm-4577-2754611-1.jpg" alt="Mesa de Jantar Isis" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Isis</h3>
+              <p class="description">Base geométrica e tampo preto para um visual arrojado.</p>
+              <p class="price">R$ 2.500,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Modern-Mesa-de-Jantar-Redonda-com-Tampo-de-Vidro-Isabela-Off-White-e-Ype-117-cm-4741-1554611-1.jpg" alt="Mesa de Jantar Isabela" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Isabela</h3>
+              <p class="description">Inspiração nórdica com base cruzada e tampo off-white.</p>
+              <p class="price">R$ 2.150,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Modern-Mesa-de-Jantar-OrgC3A2nica-GrC3A3o-Nature-120-cm-7526-2439421-1.jpg" alt="Mesa Orgânica Grão" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa Orgânica Grão</h3>
+              <p class="description">Formas fluidas e pés finos para um toque retrô e descolado.</p>
+              <p class="price">R$ 1.350,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/Rivatti-Mesa-de-Jantar-Redonda-Eiffel-Madeira-120-cm-6713-384664-1.webp" alt="Mesa de Jantar Eiffel Vidro" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Eiffel Vidro</h3>
+              <p class="description">Design icônico com base de madeira e aço, e tampo de vidro temperado.</p>
+              <p class="price">R$ 950,00</p>
+            </div>
+          </div>
+          <div class="product-card">
+            <div class="image-container"><img src="uploads/New-Green-Mesa-de-Jantar-Redonda-Eiffel-Wood-AmC3AAndoa-90-cm-8788-881476-1.webp" alt="Mesa de Jantar Eiffel Wood" onclick="openModal(this.src)"></div>
+            <div class="product-info">
+              <h3>Mesa de Jantar Eiffel Wood</h3>
+              <p class="description">Aconchego da madeira com a modernidade da base Eiffel.</p>
+              <p class="price">R$ 870,00</p>
+            </div>
+          </div>
+        </div>
+        <p class="no-results-message" style="display: none;">Nenhum produto encontrado.</p>
+      </div>
+
+      <div id="cadeiras" class="page">
+        <h2>Nossas Cadeiras</h2>
+        <div class="gallery">
+            <div class="product-card">
+                <div class="image-container"><img src="uploads/Kit-2-Cadeiras-Oiti-Natuame-Linho-Cru-scaled-1.jpg" alt="Cadeira Oiti Linho" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Cadeira Oiti Linho</h3>
+                  <p class="description">Conforto e sofisticação para sua sala de jantar.</p>
+                  <p class="price">R$ 450,00</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="image-container"><img src="https://images.tcdn.com.br/img/img_prod/503257/cadeira_de_escritorio_presidente_monique_big_caramelo_3743_1_34af4a373bcc8823fbc537282606ff23.png" alt="Cadeira de Escritório Monique" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Cadeira de Escritório Monique</h3>
+                  <p class="description">Ergonomia e estilo para seu home office.</p>
+                  <p class="price">R$ 1.890,00</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="image-container"><img src="https://images.tcdn.com.br/img/img_prod/825325/cadeira_madeira_livia_chocolate_sala_jantar_cozinha_gourmet_luxo_moderna_668_1_9c38c68b2bee5379834c7ca534bba8af_20250819101728.jpg" alt="Cadeira de Madeira Livia" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Cadeira de Madeira Livia</h3>
+                  <p class="description">Design moderno e robusto para cozinhas e áreas gourmet.</p>
+                  <p class="price">R$ 620,00</p>
+                </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/conjunto_2_cadeiras_de_madeira_juliana_class_madeira_linho_bege_123461477_1_79afbcaa4e82be6d66ae0272e3952c7c.webp" alt="Conjunto Sala de Jantar Juliana" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Conjunto Sala de Jantar Juliana</h3>
+                <p class="description">Elegância e conforto com encosto em matelassê.</p>
+                <p class="price">R$ 789,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/cadeira_para_mesa_de_jantar_britney_43cm_madeira_macica_courino_factor_bege_sallar_home_1297_1_10f87b13740facba699cf34730f9656d.webp" alt="Cadeira de Jantar Britney" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Cadeira de Jantar Britney</h3>
+                <p class="description">Linhas modernas e madeira maciça para um toque de classe.</p>
+                <p class="price">R$ 480,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/cadeira_encosto_palhinha_bistro_gourmet_luxo_estofada_139_1_20813cef3ba56133f9238f1d292193d0.webp" alt="Cadeira Bistrô Viena" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Cadeira Bistrô Viena</h3>
+                <p class="description">O charme clássico da palhinha para cozinhas e varandas.</p>
+                <p class="price">R$ 550,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/cadeira_de_jantar_estofada_ottawa_amendoa_e_linho_off_white_1949_1_1e3b4fcef9dae55443d100b38666812a.webp" alt="Poltrona de Jantar Ottawa" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Poltrona de Jantar Ottawa</h3>
+                <p class="description">Conforto de uma poltrona com a elegância para sua mesa.</p>
+                <p class="price">R$ 920,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/kit_2_cadeiras_nature_class_linho_cru_4427_1_e6a0750221a52dfe06779edf1a358fdd.webp" alt="Kit Cadeiras Nature Class" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Kit Cadeiras Nature Class</h3>
+                <p class="description">Design minimalista e aconchegante para o dia a dia.</p>
+                <p class="price">R$ 699,90</p>
+              </div>
+            </div>
+             <div class="product-card">
+              <div class="image-container"><img src="uploads/Mobillare-Conjunto-com-2-Cadeiras-de-Jantar-Esmeralda-I-Imbuia-e-Off-White-3389-092067-1.webp" alt="Conjunto Esmeralda I" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Conjunto Esmeralda I</h3>
+                <p class="description">Design contemporâneo com assento estofado e linhas elegantes.</p>
+                <p class="price">R$ 950,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Mobly-Conjunto-com-2-Cadeiras-Sindy-Verde-Pernas-Cromadas-9254-748828-1.webp" alt="Conjunto Sindy Verde" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Conjunto Sindy Verde</h3>
+                <p class="description">Estilo moderno com assento verde vibrante e pernas cromadas.</p>
+                <p class="price">R$ 680,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Modern-Cadeira-Eva-PoliC3A9ster-Off-White-1817-0311861-1.webp" alt="Cadeira Eva Off-White" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Cadeira Eva Off-White</h3>
+                <p class="description">Conforto e sofisticação em peça única com estofado integral.</p>
+                <p class="price">R$ 790,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Mobly-Cadeira-Eames-Walnut-Madeira-5050-164115-1.webp" alt="Cadeira Eames Walnut" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Cadeira Eames Walnut</h3>
+                <p class="description">Clássico do design Eames com acabamento em madeira nogueira.</p>
+                <p class="price">R$ 540,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Modern-Conjunto-com-2-Cadeiras-Malba-Tela-FreijC3B3-e-Verde-5161-9967661-1.webp" alt="Conjunto Malba Verde" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Conjunto Malba Verde</h3>
+                <p class="description">Encosto em tela, estofado verde e madeira freijó para um look natural.</p>
+                <p class="price">R$ 1.250,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Mobly-Conjunto-com-2-Cadeiras-de-Jantar-Esmeralda-II-Caramelo-e-Bege-7389-192067-1.webp" alt="Conjunto Esmeralda II" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Conjunto Esmeralda II</h3>
+                <p class="description">Combinação de caramelo e bege para um visual acolhedor e moderno.</p>
+                <p class="price">R$ 990,00</p>
+              </div>
+            </div>
+        </div>
+        <p class="no-results-message" style="display: none;">Nenhum produto encontrado.</p>
+      </div>
+      
+      <div id="almofadas" class="page">
+        <h2>Nossas Almofadas</h2>
+        <div class="gallery">
+            <div class="product-card">
+                <div class="image-container"><img src="https://images.tcdn.com.br/img/img_prod/1182945/jogo_de_almofadas_decorativas_folhas_verdes_9915_1_593ecc2f18c7ab02c1bb37067dc37f38.jpg" alt="Almofadas Folhas Verdes" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Kit Almofadas Folhas</h3>
+                  <p class="description">Toque de natureza e frescor para seu sofá.</p>
+                  <p class="price">R$ 180,00</p>
+                </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Artesanal-Teares-Almofada-Neutro-45x30-Cinza-7315-268297-1.webp" alt="Almofada Retangular Listrada" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Retangular Listrada</h3>
+                <p class="description">Design moderno com listras diagonais em tons neutros.</p>
+                <p class="price">R$ 79,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/images (3).jpeg" alt="Kit 4 Almofadas Macramê Rosé" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Kit 4 Almofadas Macramê Rosé</h3>
+                <p class="description">Textura delicada em macramê para um ambiente aconchegante.</p>
+                <p class="price">R$ 199,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Mobly-Almofada-Decorativa-Retangular-Candy-30x45-Suede-Azul-Marinho-6146-0662501-1.webp" alt="Almofada Suede Azul Marinho" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Suede Azul Marinho</h3>
+                <p class="description">Toque aveludado e cor profunda para sofás e poltronas.</p>
+                <p class="price">R$ 69,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Artesanal-Teares-Almofada-Neutro-V-40x40-Bege-e-Verde-9992-128297-1.webp" alt="Almofada Folha" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Folha</h3>
+                <p class="description">Estampa botânica que traz a natureza para dentro de casa.</p>
+                <p class="price">R$ 89,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/Mobly-Almofada-Decorativa-Redonda-Candy-45x45-Suede-Preta-6137-8662501-1.webp" alt="Almofada Redonda Suede Preta" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Redonda Suede Preta</h3>
+                <p class="description">Formato diferenciado para uma composição moderna e ousada.</p>
+                <p class="price">R$ 99,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/images (2).jpeg" alt="Almofada Capitonê Bege" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Capitonê Bege</h3>
+                <p class="description">Elegância clássica do botonê para um toque de sofisticação.</p>
+                <p class="price">R$ 119,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/81vtOCm3V0L._UF894,1000_QL80_.jpg" alt="Kit 2 Almofadas Floral Moderno" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Kit 2 Almofadas Floral Moderno</h3>
+                <p class="description">Estampa floral vibrante em azul e mostarda.</p>
+                <p class="price">R$ 149,90</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/capa_almofada_lisboa_1700_3.jpg" alt="Almofada Lisboa Cru" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Lisboa Cru</h3>
+                <p class="description">Textura rústica e natural do linho para um look clean.</p>
+                <p class="price">R$ 75,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/download.jpeg" alt="Almofada Veludo Chumbo" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Almofada Veludo Chumbo</h3>
+                <p class="description">Conforto e sobriedade do veludo em tom de chumbo.</p>
+                <p class="price">R$ 85,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="image-container"><img src="uploads/WhatsAppImage2024-10-22at09.03.41_e67e8b4f-6614-4b6a-96ea-db60f02f8d65_800x.webp" alt="Kit 4 Almofadas Decorativas" onclick="openModal(this.src)"></div>
+              <div class="product-info">
+                <h3>Kit 4 Almofadas Decorativas</h3>
+                <p class="description">Composição charmosa com pompons e fitas decorativas.</p>
+                <p class="price">R$ 220,00</p>
+              </div>
+            </div>
+            <div class="product-card">
+                <div class="image-container"><img src="uploads/download.webp" alt="Almofada Listras Terracota" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Almofada Listras Terracota</h3>
+                  <p class="description">Trama texturizada com listras em tons terrosos e vibrantes.</p>
+                  <p class="price">R$ 95,00</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="image-container"><img src="uploads/shopping.webp" alt="Almofada Waffle Bege" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Almofada Waffle Bege</h3>
+                  <p class="description">Textura waffle aconchegante com borda elegante, em tom neutro.</p>
+                  <p class="price">R$ 110,00</p>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="image-container"><img src="uploads/shopping (1).webp" alt="Assento Futon Losango Menta" onclick="openModal(this.src)"></div>
+                <div class="product-info">
+                  <h3>Assento Futon Losango Menta</h3>
+                  <p class="description">Conforto para cadeiras com estampa geométrica em verde menta.</p>
+                  <p class="price">R$ 75,00</p>
+                </div>
+            </div>
+        </div>
+        <p class="no-results-message" style="display: none;">Nenhum produto encontrado.</p>
+      </div>
+
+    </main>
+  </div>
+  
+  <div id="myModal" class="modal">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <img class="modal-content" id="modalImage">
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
